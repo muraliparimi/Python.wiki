@@ -10,3 +10,6 @@ class Dog:
 ```
 
 
+***
+
+# Inheritance and Composition
